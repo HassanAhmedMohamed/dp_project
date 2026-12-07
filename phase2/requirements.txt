@@ -1,0 +1,8 @@
+numpy>=1.26
+psutil>=5.9
+dask[distributed]>=2024.1
+pytest>=8.0
+# needed by the next phases (GUI, charts, PDF report):
+matplotlib>=3.8
+PyQt6>=6.6
+reportlab>=4.0
